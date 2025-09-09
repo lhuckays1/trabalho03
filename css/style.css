@@ -1,0 +1,289 @@
+*{
+    line-height: 20px;
+}
+
+.principal{
+    margin-top: 20px;
+}
+
+
+.icon1{
+    width: 5%;
+}
+
+.icon2{
+    width: 5%;
+}
+
+.icon3{
+    width: 5%;
+}
+
+.icon{
+    margin-right: 2%;
+    border-radius: 14px;
+    width: 10%;
+    height: 25px;
+    margin-top: 28px;
+    text-align: center;
+    align-items: center;
+}
+
+header a{
+    font-family: Alegreya SC, Sans-serif;
+    letter-spacing: 0;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+}
+.info{
+    margin-top: 40px;
+}
+.s1 h1{
+    font-family: "Alegreya Sans", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-top: 15px;
+}
+
+.s1div2{
+    background-image: url(../imagens/background1.png);
+    background-size: cover;
+    width: 100%;
+    height: 40%;
+}
+
+.whatsapp{
+    padding-top: 5px;
+}
+
+.telefone{
+    padding-top: 5px;
+}
+
+.acomodacoes{
+    padding-top: 2px;
+}
+
+.s2{
+    margin-top: 20px;
+}
+
+.s2 h2{
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.s2div1{
+    margin-right: 3%;
+}
+
+.s2form #select{
+    border-radius: 14px;
+    width: 100%;
+    height: 42px;
+    font-family: "Alegreya Sans", sans-serif;
+    border: solid 0.5px #ccc;
+}
+
+.s2form input{
+    border-radius: 14px;
+    width: 100%;
+    height: 42px;
+    font-family: "Alegreya Sans", sans-serif;
+    border: solid 0.5px #ccc;
+}
+
+.ipt{
+    width: 18.70%;
+}
+
+.ipt1{
+    width: 18.70%;
+    margin-left: 15px;
+}
+
+#btn{
+    margin-top: 15px;
+    border: none;
+}
+
+.s3{
+    margin-top: 15px;
+}
+.s3 img{
+    width: 93%;
+    border-radius: 15px;
+    padding-top: 15px;
+}
+
+.s3 h3{
+    font-family: "Alegreya SC", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    margin-top: 15px;
+}
+
+.s3 p{
+    font-family: "Alegreya SC", Sans-serif;
+    color: #7a7a7a;
+    font-size: 13px;
+}
+
+.s3 div{
+    border: solid 0.5px #ccc;
+    border-radius: 15px;
+    width: 47.5%;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+.negrito{
+    font-weight: bold;
+}
+
+
+.s4 h1{
+    font-family: "Alegreya Sans", sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    padding-top: 35px;
+    padding-bottom: 10px;
+}
+
+.s4 p{
+    font-family: "Alegreya Sans", sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+
+.s4 label{
+    font-family: "Alegreya Sans", sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+
+.s4 input{
+    width: 95%;
+    height: 47;
+    border-radius: 14px;
+    border: none;
+    margin-bottom: 20px;
+    padding-left: 15px;
+}
+
+.s4 input[type="date"]::-webkit-datetime-edit {
+  color: transparent; /* Makes the text invisible */
+}
+
+.s4 textarea{
+    width: 98.3%;
+    height: 150;
+    border-radius: 14px;
+}
+
+#enviar{
+    width: 98.3%;
+    margin-top: 25px;
+    font-family: "Alegreya Sans", sans-serif;
+    color: black;
+    font-size: 17px;
+}
+
+.grupo{
+    text-align: left;
+}
+
+.s5 span{
+    vertical-align: 13px;
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 13px;
+    color: black;
+    font-weight: bold;
+}
+
+.rodape{
+    margin-right: 21%;
+    margin-left: 23%;
+}
+
+.s5 h1{
+    font-family: "Alegreya Sans", sans-serif;
+    font-size: 19px;
+    color: black;
+    font-weight: bold;
+    padding-top: 42px;
+    padding-bottom: 35px;
+}
+
+.tel{
+    border-radius: 6px;
+}
+
+.s6{
+    margin-top: 30px;
+    padding-bottom: 55px;
+}
+
+.s6 p{
+    font-family: "Muli", Sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 18px;
+}
+
+.p1{
+    margin-bottom: 10px;
+}
+
+.s6 a{
+    text-decoration: none;
+    font-family: "Roboto", Sans-serif;
+    color: black;
+    font-size: 13px;
+}
+
+.s6 .negrito{
+    font-weight: bold;
+}
+
+.vermelho{
+    color: red;
+}
+
+.semnegrito{
+    font-weight: normal;
+}
+
+.p2{
+    margin-top: 10px;
+}
+
+.seguro{
+    margin-top: 18px;
+}
+
+.reclameaqui{
+    margin-top: 30px;
+}
